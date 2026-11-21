@@ -988,6 +988,53 @@
     "category": "science",
     "categoryName": "과학"
    }
+  ],
+  "2026-11-22": [
+   {
+    "term": "Pyrolysis",
+    "reading": "열분해",
+    "summary": "물질에 열을 가하여 화학적으로 분해하는 과정을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/열분해",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "리만 가설",
+    "reading": "",
+    "summary": "리만 제타 함수의 제로점들이 모두 특정 직선 위에 있다는 수학적 가설을 뜻한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/리만_가설",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "패혈증",
+    "reading": "",
+    "summary": "세균 등 병원균의 감염이 혈류를 타고 전신으로 퍼져 몸 전체에 염증 반응이 일어나 생명을 위협할 수 있는 상태를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/패혈증",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "디지털세",
+    "reading": "",
+    "summary": "국내에 사업장을 두지 않은 인터넷 플랫폼 기업이 그 나라 이용자로부터 벌어들인 수익에 대해 부과하는 세금을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/디지털세",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "우편 투표",
+    "reading": "",
+    "summary": "선거인이 투표소에 직접 가지 않고 우편으로 투표용지를 보내 투표하는 방식을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/우편_투표",
+    "category": "world",
+    "categoryName": "국제"
+   }
   ]
  }
 }
