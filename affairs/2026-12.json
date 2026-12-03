@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "month": "2026-12",
+ "days": {
+  "2026-12-04": [
+   {
+    "term": "VFX",
+    "reading": "시각특수효과",
+    "summary": "실제 촬영으로 담기 어려운 장면을 컴퓨터 그래픽으로 만들어 내는 영상 제작 기술을 말한다. Visual Effects의 줄임말이다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/시각_효과",
+    "category": "culture",
+    "categoryName": "문화"
+   },
+   {
+    "term": "도덕적 공황",
+    "reading": "",
+    "summary": "사회나 집단이 특정 대상을 도덕적 위협으로 과장되어 인식하며 느끼는 집단적 불안 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/도덕적_공황",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "국민주권",
+    "reading": "",
+    "summary": "국가의 주권이 특정 개인이나 세력이 아니라 국민 전체에게 있으며, 국민이 국가 운영의 최종 결정권을 가진다는 원리를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/국민주권",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "심폐소생술",
+    "reading": "",
+    "summary": "심장과 호흡이 멈춘 사람에게 인공적으로 혈액을 순환시키고 산소를 공급하여 생명을 유지하려는 응급처치를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/심폐소생술",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "영공",
+    "reading": "",
+    "summary": "한 나라의 주권이 미치는 영토와 영해 상공의 공간으로, 외국 항공기의 진입이 제한되는 지역을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/영공",
+    "category": "world",
+    "categoryName": "국제"
+   }
+  ]
+ }
+}
