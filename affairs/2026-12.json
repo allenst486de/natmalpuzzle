@@ -48,6 +48,53 @@
     "category": "world",
     "categoryName": "국제"
    }
+  ],
+  "2026-12-05": [
+   {
+    "term": "Function Analysis",
+    "reading": "함수해석학",
+    "summary": "함수의 연속성·미분 가능성 등을 연구하는 수학의 한 분과를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/함수해석학",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "Full Employment",
+    "reading": "완전고용",
+    "summary": "경제활동 인구의 실업률이 자연실업률 수준에 머물러 모든 생산능력을 fullest하게 이용되는 상태를 뜻한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/완전_고용",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "랜섬웨어",
+    "reading": "",
+    "summary": "파일이나 시스템을 암호화해 인질로 삼고 몸값을 요구하는 악성 프로그램을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/랜섬웨어",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "난각막",
+    "reading": "",
+    "summary": "눈의 각막과 망막 사이에 있어 빛의 초점을 조절하는 막을 뜻한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/난각막",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "Vital Signs",
+    "reading": "활력 징후",
+    "summary": "인체의 맥박·체온·호흡·혈압 등 생명이 유지되고 있는 상태를 나타내는 기본 지표를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/활력_징후",
+    "category": "science",
+    "categoryName": "과학"
+   }
   ]
  }
 }
