@@ -142,6 +142,53 @@
     "category": "it",
     "categoryName": "IT"
    }
+  ],
+  "2026-12-07": [
+   {
+    "term": "Gd",
+    "reading": "가돌리늄",
+    "summary": "원자 번호 64인 화학 원소로, 흰색 금속이며 자석 재료를 만드는 데 쓰인다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/가돌리늄",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "자전",
+    "reading": "",
+    "summary": "물체가 외부에서 받은 힘에 의해 회전축을 중심으로 스스로 도는 현상을 뜻한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/자전",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "노로바이러스",
+    "reading": "",
+    "summary": "성GI에서 유래한 비열성 바이러스로, 식중독을 일으키는 병원체이다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/노로바이러스",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "법원행정처",
+    "reading": "",
+    "summary": "대법원 산하에서 사법행정을 담당하고 법원 조직과 행정 업무를 지원하는 기관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/법원행정처",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "직권남용",
+    "reading": "",
+    "summary": "직무상 인정된 권한을 이용해 부정한 목적을 달성하거나 타인에게 손해를 가하는 행위를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/직권남용죄",
+    "category": "society",
+    "categoryName": "사회"
+   }
   ]
  }
 }
