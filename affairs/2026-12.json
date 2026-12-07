@@ -189,6 +189,53 @@
     "category": "society",
     "categoryName": "사회"
    }
+  ],
+  "2026-12-08": [
+   {
+    "term": "황반변성",
+    "reading": "",
+    "summary": "눈의 황반이 변성되어 중심 시력이 점차 떨어지는 질환을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/황반변성",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "물물교환",
+    "reading": "",
+    "summary": "화폐를 사용하지 않고 재화와 재화를 직접 교환하는 거래 방식을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/물물교환",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "갑상선기능저하증",
+    "reading": "",
+    "summary": "갑상선 호르몬이 부족하여 신체의 대사 기능이 떨어지고 피로, 부종, 체중 증가 등이 나타나는 질환을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/갑상샘저하증",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "셧다운",
+    "reading": "",
+    "summary": "국가 예산안 처리 실패 등으로 정부 기관의 업무가 일시 정지되고 공공서비스가 중단되는 상황을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/셧다운",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "북핵",
+    "reading": "",
+    "summary": "북한, 즉 조선민주주의인민공화국이 개발하거나 보유한 핵무기와 핵물질 생산 및 무기화 관련 프로그램을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/조선민주주의인민공화국의_대량살상무기",
+    "category": "politics",
+    "categoryName": "정치"
+   }
   ]
  }
 }
