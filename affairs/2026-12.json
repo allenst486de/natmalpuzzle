@@ -236,6 +236,53 @@
     "category": "politics",
     "categoryName": "정치"
    }
+  ],
+  "2026-12-09": [
+   {
+    "term": "낙인 효과",
+    "reading": "",
+    "summary": "특정한 속성이나 행동에 부정적인 평가가 따라붙어 그 대상이 사회적으로 차별받거나 불이익을 받는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/낙인_이론",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "사이버 보안",
+    "reading": "",
+    "summary": "인터넷이나 네트워크에 연결된 정보와 시스템을 무단 접근이나 공격으로부터 보호하는 활동을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/컴퓨터_보안",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "법치주의",
+    "reading": "",
+    "summary": "국가의 권력 행사와 사회 질서가 법률에 따라 이루어져야 하며, 누구든 법 앞에 평등하다는 정치 원리를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/법치주의",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "장내 세균",
+    "reading": "",
+    "summary": "사람이나 동물의 장 속에 서식하는 세균의 총체를 말하며, 소화와 면역에 관여한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/장내미생물군",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "촉법소년",
+    "reading": "",
+    "summary": "형사 처벌을 받을 능력이 없는 일정 연령 미만의 소년으로, 범죄를 저질러도 보호 처분을 받는 아동·청소년을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/촉법소년",
+    "category": "society",
+    "categoryName": "사회"
+   }
   ]
  }
 }
