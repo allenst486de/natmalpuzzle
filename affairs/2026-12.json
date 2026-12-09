@@ -283,6 +283,53 @@
     "category": "society",
     "categoryName": "사회"
    }
+  ],
+  "2026-12-10": [
+   {
+    "term": "Licence Fee",
+    "reading": "수신료",
+    "summary": "방송 수신 기기를 보유한 가구나 사업자가 공영 방송의 운영 재원을 위해 정기적으로 납부하는 요금을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/수신료_징수제",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "Structural Color",
+    "reading": "구조색",
+    "summary": "물질 표면의 미세한 나노 구조가 빛을 간섭·회절시켜 색을 나타내는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/구조색",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "Dot Plot",
+    "reading": "점도표",
+    "summary": "두 변수의 관측값을 직교 좌표 평면 위에 점으로 찍어 분포와 상관관계를 시각화하는 그래프를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/점_도표",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "재사용 발사체",
+    "reading": "",
+    "summary": "발사 후 회수하여 다시 쓸 수 있도록 설계된 우주발사체를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/재사용_가능_우주발사체",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "유엔 안보리 결의",
+    "reading": "",
+    "summary": "유엔 안전보장이사회가 국제 평화와 안전을 유지하기 위해 채택하는 구속력 있는 결정을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/유엔_안전_보장_이사회_결의",
+    "category": "politics",
+    "categoryName": "정치"
+   }
   ]
  }
 }
