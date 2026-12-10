@@ -330,6 +330,53 @@
     "category": "politics",
     "categoryName": "정치"
    }
+  ],
+  "2026-12-11": [
+   {
+    "term": "Bilbao effect",
+    "reading": "빌바오 효과",
+    "summary": "유명 건축가의 독창적인 건물이 지역 경제와 도시 이미지를 활성화하는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/스타키텍트",
+    "category": "culture",
+    "categoryName": "문화"
+   },
+   {
+    "term": "경제사회노동위원회",
+    "reading": "",
+    "summary": "노사정 대표가 참여해 노동 정책과 경제 현안을 논의·합의하는 대통령 직속 사회적 대화 기구를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/경제사회노동위원회",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "HEV",
+    "reading": "하이브리드 차량",
+    "summary": "내연기관과 전기모터를 함께 동력원으로 사용하는 자동차를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/하이브리드_차량",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "North Star",
+    "reading": "북극성",
+    "summary": "지구의 자전축 연장선상에 위치해 밤하늘에서 거의 움직이지 않고 북쪽을 가리키는 별을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/북극성",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "디지털 디톡스",
+    "reading": "",
+    "summary": "스마트폰, 컴퓨터 등 디지털 기기 사용을 자제하거나 중단하여 심신의 피로를 해소하고 일상생활의 균형을 되찾는 활동을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/디지털_디톡스",
+    "category": "life",
+    "categoryName": "생활"
+   }
   ]
  }
 }
