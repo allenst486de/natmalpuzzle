@@ -377,6 +377,53 @@
     "category": "life",
     "categoryName": "생활"
    }
+  ],
+  "2026-12-12": [
+   {
+    "term": "HBM3E",
+    "reading": "",
+    "summary": "HBM(고대역 메모리) 3세대 제품의 성능을 높인 확장 버전으로, 데이터 처리 속도와 전력 효율을 개선한 고성능 메모리 반도체를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/고대역_메모리",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "아시안게임",
+    "reading": "",
+    "summary": "아시아 지역 국가들이 참가하여 4년마다 열리는 종합 스포츠 대회를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/아시안_게임",
+    "category": "culture",
+    "categoryName": "문화"
+   },
+   {
+    "term": "정보통신망법",
+    "reading": "",
+    "summary": "정보통신망의 이용 촉진과 정보 보호 등에 관한 사항을 규정한 법률을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/정보통신망_이용촉진_및_정보보호_등에_관한_법률",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "SFTS",
+    "reading": "중증열성혈소판감소증후군",
+    "summary": "진드기에 물려 발생하며 발열과 혈소판 감소를 일으키는 바이러스성 감염병을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/중증열성혈소판감소증후군",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "증안펀드",
+    "reading": "",
+    "summary": "증권시장의 안정을 위해 금융기관들이 공동으로 조성하여 주식을 매입하는 펀드를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/증권시장안정펀드",
+    "category": "economy",
+    "categoryName": "경제"
+   }
   ]
  }
 }
