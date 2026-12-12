@@ -424,6 +424,53 @@
     "category": "economy",
     "categoryName": "경제"
    }
+  ],
+  "2026-12-13": [
+   {
+    "term": "Think tank",
+    "reading": "싱크탱크",
+    "summary": "정책 수립에 필요한 정보와 대안을 연구·제공하는 전문 연구 기관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/싱크탱크",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "힉스 보손",
+    "reading": "",
+    "summary": "입자 물리학의 표준 모형에서 다른 입자들에게 질량을 부여하는 메커니즘과 관련된 기본 입자를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/힉스_보손",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "USTR",
+    "reading": "무역대표부",
+    "summary": "미국 대통령 직속으로 통상 정책 수립과 교섭을 총괄하는 행정 기관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/미국_무역대표부",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "열전도도",
+    "reading": "",
+    "summary": "물질이 열을 전도하는 능력을 나타내는 물리량으로, 단위 면적당 단위 시간당 온도 기울기에 비례하는 열유량을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/열전도율",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "Mortgage",
+    "reading": "모기지",
+    "summary": "부동산 등을 담보로 제공하고 자금을 빌리는 대출 방식 또는 그 담보권 자체를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/모기지_론",
+    "category": "economy",
+    "categoryName": "경제"
+   }
   ]
  }
 }
