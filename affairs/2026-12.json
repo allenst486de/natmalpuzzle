@@ -518,6 +518,53 @@
     "category": "world",
     "categoryName": "국제"
    }
+  ],
+  "2026-12-15": [
+   {
+    "term": "NES, Night Eating Syndrome",
+    "reading": "야식증후군",
+    "summary": "저녁 이후나 야간에 과도하게 음식을 섭취하고 수면 중에도 깨어나 먹는 증상이 반복되는 질환을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/야식증",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "End-to-End Encryption",
+    "reading": "종단간 암호화",
+    "summary": "데이터를 보낸 사람과 받는 사람만 내용을 볼 수 있도록 송신자 단말에서 암호화해 수신자 단말에서만 복호화하는 방식을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/단대단_암호화",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "SGLT2 억제제",
+    "reading": "",
+    "summary": "신장에서 포도당 재흡수를 담당하는 SGLT2 단백질을 억제해 소변으로 당을 배출시킴으로써 혈당을 낮추는 당뇨병 치료제를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/SGLT2_억제제",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "복막투석",
+    "reading": "",
+    "summary": "복막을 투석막으로 이용해 복강 내에 투석액을 넣고 노폐물과 수분을 제거하는 신대체 요법을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/복막투석",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "핵연료 재처리",
+    "reading": "",
+    "summary": "사용 후 핵연료에서 재사용 가능한 물질을 분리 추출하는 과정을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/핵연료_재처리",
+    "category": "science",
+    "categoryName": "과학"
+   }
   ]
  }
 }
