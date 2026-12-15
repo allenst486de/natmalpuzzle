@@ -565,6 +565,53 @@
     "category": "science",
     "categoryName": "과학"
    }
+  ],
+  "2026-12-16": [
+   {
+    "term": "MIKTA",
+    "reading": "믹타",
+    "summary": "멕시코, 인도네시아, 한국, 터키, 오스트레일리아 5개 중견국이 결성한 협의체를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/MIKTA",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "Memory semiconductor",
+    "reading": "메모리 반도체",
+    "summary": "데이터를 저장하고 유지하는 기능을 하는 반도체 소자를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/반도체_메모리",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "공시지가",
+    "reading": "",
+    "summary": "국토교통부 장관이 조사·평가하여 공시하는 단위 면적당 토지 가격을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/공시지가",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "Agent-Based Model",
+    "reading": "행위자 기반 모형",
+    "summary": "자율적인 행위자들의 상호작용을 시뮬레이션하여 복잡계 현상을 분석하는 계산 모형을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/행위자_기반_모형",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "마운자로",
+    "reading": "",
+    "summary": "제2형 당뇨병 및 비만 치료에 쓰이는 티르제파타이드 성분 주사제의 상품명을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/티르제파타이드",
+    "category": "life",
+    "categoryName": "생활"
+   }
   ]
  }
 }
