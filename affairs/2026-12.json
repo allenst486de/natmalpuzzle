@@ -612,6 +612,53 @@
     "category": "life",
     "categoryName": "생활"
    }
+  ],
+  "2026-12-17": [
+   {
+    "term": "SCM",
+    "reading": "한미안보협의회의",
+    "summary": "한국과 미국이 안보 현안을 논의하고 동맹 협력 방안을 결정하기 위해 정례적으로 개최하는 장관급 회의를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/한미_안보협의회의",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "World Youth Day",
+    "reading": "세계청년대회",
+    "summary": "가톨릭 교회가 주최하여 세계 각국의 젊은이들이 한자리에 모여 신앙을 나누고 축제를 벌이는 국제 행사를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/세계_청년_대회",
+    "category": "culture",
+    "categoryName": "문화"
+   },
+   {
+    "term": "Model Collapse",
+    "reading": "모델 붕괴",
+    "summary": "인공지능 모델이 스스로 생성한 데이터로 반복 학습되면서 성능이 저하되고 다양성을 잃어가는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/모델_붕괴",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "UNDOF",
+    "reading": "유엔 평화유지군",
+    "summary": "골란 고원에서 이스라엘과 시리아의 휴전을 감시하기 위해 설치된 유엔 평화유지군을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/유엔_평화_유지_활동",
+    "category": "world",
+    "categoryName": "국제"
+   },
+   {
+    "term": "AMPAS",
+    "reading": "미국 영화예술과학아카데미",
+    "summary": "미국 영화 업계의 발전을 위해 설립된 전문가 단체로, 아카데미상을 주관한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/영화_예술_과학_아카데미",
+    "category": "culture",
+    "categoryName": "문화"
+   }
   ]
  }
 }
