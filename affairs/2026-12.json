@@ -659,6 +659,53 @@
     "category": "culture",
     "categoryName": "문화"
    }
+  ],
+  "2026-12-18": [
+   {
+    "term": "스태그플레이션",
+    "reading": "",
+    "summary": "경제 성장이 정체되고 실업이 증가하는 가운데 물가 상승이 동시에 발생하는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/스태그플레이션",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "시국선언",
+    "reading": "",
+    "summary": "사회적·정치적 현안에 대해 지식인·종교인·시민단체 등이 입장을 밝히는 공개 선언을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/시국선언",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "Pickleball",
+    "reading": "피클볼",
+    "summary": "테니스·배드민턴·탁구 요소를 결합한 라켓 스포츠로, 작은 코트에서 플라스틱 공을 주고받는 경기를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/피클볼",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "생명정치",
+    "reading": "",
+    "summary": "권력이 인구의 생명·건강·신체를 관리·통제하는 정치 기제를 뜻한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/생명정치",
+    "category": "culture",
+    "categoryName": "문화"
+   },
+   {
+    "term": "상원",
+    "reading": "",
+    "summary": "양원제 의회에서 하원과 함께 입법권을 구성하는 상위 의회를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/상원",
+    "category": "politics",
+    "categoryName": "정치"
+   }
   ]
  }
 }
