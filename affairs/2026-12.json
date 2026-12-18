@@ -706,6 +706,53 @@
     "category": "politics",
     "categoryName": "정치"
    }
+  ],
+  "2026-12-19": [
+   {
+    "term": "양수발전소",
+    "reading": "",
+    "summary": "전력 수요가 적을 때 남는 전기로 물을 상부 댐에 퍼 올리고, 수요가 많을 때 물을 떨어뜨려 전기를 생산하는 발전소를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/양수_발전",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "다이어울프",
+    "reading": "",
+    "summary": "신생대 플라이스토세에 북아메리카 등에 서식했던 대형 늑대과 포유류를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/다이어울프",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "비관세 장벽",
+    "reading": "",
+    "summary": "관세 이외의 방법으로 수입을 제한하거나 자국 산업을 보호하기 위한 무역 정책 수단을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/비관세_장벽",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "이노시톨",
+    "reading": "",
+    "summary": "세포막 구성과 신호 전달, 인슐린 대사 등에 관여하는 비타민 B군 유사 물질을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/이노시톨",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "근육 손실",
+    "reading": "",
+    "summary": "노화나 질병, 활동 부족 등으로 근육의 양과 기능이 감소하는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/근위축증",
+    "category": "science",
+    "categoryName": "과학"
+   }
   ]
  }
 }
