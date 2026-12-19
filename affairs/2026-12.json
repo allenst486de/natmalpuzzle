@@ -753,6 +753,53 @@
     "category": "science",
     "categoryName": "과학"
    }
+  ],
+  "2026-12-20": [
+   {
+    "term": "암호화폐",
+    "reading": "",
+    "summary": "암호 기술을 이용해 발행과 거래를 관리하는 디지털 자산을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/암호화폐",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "시가총액",
+    "reading": "",
+    "summary": "주식의 현재 주가에 발행 주식 수를 곱한 회사의 전체 가치를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/시가총액",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "이상기후",
+    "reading": "",
+    "summary": "평년과 크게 다른 기후 현상이 나타나는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/기상이변",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "연구용 원자로",
+    "reading": "",
+    "summary": "연구와 실험, 동위원소 생산 등을 목적으로 사용하는 원자로를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/연구용_원자로",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "우라늄 농축",
+    "reading": "",
+    "summary": "천연 우라늄에서 핵분열이 잘 일어나는 우라늄-235의 비율을 높이는 과정을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/농축_우라늄",
+    "category": "politics",
+    "categoryName": "정치"
+   }
   ]
  }
 }
