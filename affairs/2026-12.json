@@ -800,6 +800,53 @@
     "category": "politics",
     "categoryName": "정치"
    }
+  ],
+  "2026-12-21": [
+   {
+    "term": "Neuromorphic Semiconductor",
+    "reading": "뉴로모픽 반도체",
+    "summary": "인간의 뇌 신경망 구조와 동작 방식을 모방해 정보를 처리하는 반도체를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/인지_컴퓨터",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "SNAP",
+    "reading": "푸드 스탬프",
+    "summary": "미국에서 저소득층의 식료품 구매를 지원하는 정부 보조 프로그램을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/영양_보충_지원_프로그램",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "대통령 선거",
+    "reading": "",
+    "summary": "국가의 대통령을 국민이 직접 또는 간접으로 선출하는 선거를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/대통령_선거",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "Cyber Resilience",
+    "reading": "사이버 회복력",
+    "summary": "사이버 공격이나 시스템 장애 등 위협 상황에서도 핵심 기능을 유지하고 빠르게 복구하는 능력을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/사이버_회복탄력성",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "Guardrail",
+    "reading": "가드레일",
+    "summary": "인공지능 모델이 부적절하거나 유해한 결과를 내지 않도록 제한하는 안전 장치를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/보호_난간",
+    "category": "it",
+    "categoryName": "IT"
+   }
   ]
  }
 }
