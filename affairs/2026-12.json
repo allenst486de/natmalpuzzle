@@ -847,6 +847,53 @@
     "category": "it",
     "categoryName": "IT"
    }
+  ],
+  "2026-12-22": [
+   {
+    "term": "ITS",
+    "reading": "지능형교통체계",
+    "summary": "정보통신 기술을 도로와 차량에 적용해 교통의 안전과 효율성을 높이는 체계를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/지능형_교통_체계",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "위장전입",
+    "reading": "",
+    "summary": "실제 거주하지 않는 주소로 주민등록을 옮기는 행위를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/위장전입",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "Heliosphere",
+    "reading": "태양권",
+    "summary": "태양에서 방출되는 태양풍이 항성간 매질과 만나 형성하는 태양 주위의 영역을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/태양권",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "EMA",
+    "reading": "유럽의약품청",
+    "summary": "유럽연합 회원국의 의약품 안전성과 효능을 평가하고 허가하는 유럽연합 산하 기관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/유럽_의약품청",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "암흑물질",
+    "reading": "",
+    "summary": "빛을 내지 않아 직접 관측하기 어렵지만 중력 효과로 존재가 추론되는 우주 물질을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/암흑물질",
+    "category": "science",
+    "categoryName": "과학"
+   }
   ]
  }
 }
