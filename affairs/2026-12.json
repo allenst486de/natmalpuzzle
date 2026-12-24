@@ -988,6 +988,53 @@
     "category": "economy",
     "categoryName": "경제"
    }
+  ],
+  "2026-12-25": [
+   {
+    "term": "슈도타킬라이트",
+    "reading": "",
+    "summary": "지진 단층에서 마찰열로 녹았다가 급격히 굳어 만들어진 유리질 암석을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/슈도타킬라이트",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "프라이버시",
+    "reading": "",
+    "summary": "개인의 사적인 정보나 생활이 타인에게 알려지지 않고 보호받을 권리를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/프라이버시",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "쓰나미",
+    "reading": "",
+    "summary": "해저 지진이나 화산 폭발 등으로 바닷물이 크게 움직여 발생하는 거대한 파도를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/지진해일",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "성단",
+    "reading": "",
+    "summary": "중력으로 서로 묶여 함께 움직이는 별들의 무리를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/성단",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "사린 가스",
+    "reading": "",
+    "summary": "신경작용제 중 하나로, 매우 독성이 강한 화학무기이다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/사린",
+    "category": "culture",
+    "categoryName": "문화"
+   }
   ]
  }
 }
