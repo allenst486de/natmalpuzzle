@@ -1035,6 +1035,53 @@
     "category": "culture",
     "categoryName": "문화"
    }
+  ],
+  "2026-12-26": [
+   {
+    "term": "육아휴직",
+    "reading": "",
+    "summary": "자녀를 양육하기 위해 근로자가 일정 기간 근무를 중단하는 제도를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/육아휴직",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "소나무재선충병",
+    "reading": "",
+    "summary": "재선충에 감염된 소나무가 고사하는 산림 병해를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/소나무재선충",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "관광도로",
+    "reading": "",
+    "summary": "자연 경관을 감상하며 주행할 수 있도록 조성된 도로를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/관광도로",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "쿠버네티스",
+    "reading": "",
+    "summary": "컨테이너화된 애플리케이션의 배포·확장·운영을 자동화하는 오픈소스 플랫폼을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/쿠버네티스",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "Satellite Internet",
+    "reading": "위성인터넷",
+    "summary": "위성을 이용해 인터넷 접속 서비스를 제공하는 통신 방식을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/위성_인터넷",
+    "category": "science",
+    "categoryName": "과학"
+   }
   ]
  }
 }
