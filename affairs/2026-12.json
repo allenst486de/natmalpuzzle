@@ -1082,6 +1082,53 @@
     "category": "science",
     "categoryName": "과학"
    }
+  ],
+  "2026-12-27": [
+   {
+    "term": "MRI",
+    "reading": "",
+    "summary": "강한 자기장과 전파를 이용해 인체 내부를 영상화하는 의료 진단 기술을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/자기공명영상",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "주요우울장애",
+    "reading": "",
+    "summary": "우울감이 지속되며 일상생활에 지장을 주는 정신 질환을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/주요_우울_장애",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "중독성",
+    "reading": "",
+    "summary": "반복 사용 시 의존성을 일으키고 끊기 어렵게 만드는 성질을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/중독",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "ISAC",
+    "reading": "",
+    "summary": "이온 빔을 가속시켜 원자핵 구조를 연구하는 과학 실험 장치를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/ISAC",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "명명권",
+    "reading": "",
+    "summary": "시설이나 상품 등에 이름을 붙일 수 있는 권리를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/명명권",
+    "category": "economy",
+    "categoryName": "경제"
+   }
   ]
  }
 }
