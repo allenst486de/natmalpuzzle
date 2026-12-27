@@ -1129,6 +1129,53 @@
     "category": "economy",
     "categoryName": "경제"
    }
+  ],
+  "2026-12-28": [
+   {
+    "term": "예금보험공사",
+    "reading": "",
+    "summary": "예금이 지급되지 않을 때 예금자를 보호하고 금융 질서를 안정시키기 위해 설립된 공공기관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/예금보험공사",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "녹색당",
+    "reading": "",
+    "summary": "환경 보호와 지속 가능한 발전을 지향하는 정치 정당을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/녹색당",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "CDS",
+    "reading": "신용부도스와프",
+    "summary": "채무자가 채무를 이행하지 못할 경우 손실을 보상받기 위한 파생금융계약을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/신용파산스왑",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "IoT",
+    "reading": "사물인터넷",
+    "summary": "사물에 센서와 통신 기능을 붙여 인터넷과 연결하는 기술을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/사물인터넷",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "눈사태",
+    "reading": "",
+    "summary": "산비탈에 쌓인 눈이 중력에 의해 갑자기 미끄러져 내려오는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/눈사태",
+    "category": "world",
+    "categoryName": "국제"
+   }
   ]
  }
 }
