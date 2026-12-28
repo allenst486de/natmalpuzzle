@@ -1176,6 +1176,53 @@
     "category": "world",
     "categoryName": "국제"
    }
+  ],
+  "2026-12-29": [
+   {
+    "term": "CDMO",
+    "reading": "",
+    "summary": "의약품의 위탁 생산과 위탁 개발을 함께 수행하는 서비스를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/의약품_위탁_생산",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "국무장관",
+    "reading": "",
+    "summary": "미국 대통령의 외교 사무를 보좌하는 국무부 장관을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/세크러트리_오브_스테이트",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "기술이전",
+    "reading": "",
+    "summary": "기술의 소유권이나 사용권을 다른 사람에게 양도하거나 허락하는 행위를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/기술이전",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "Energy Storage System",
+    "reading": "에너지 저장 시스템",
+    "summary": "전기를 저장해 두었다가 필요할 때 사용하는 시스템을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/에너지_저장",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "BSD 추측",
+    "reading": "",
+    "summary": "타원곡선의 합리적 점 개수와 L함수의 특이값을 연결하는 수학 추측을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/버치-스위너턴다이어_추측",
+    "category": "it",
+    "categoryName": "IT"
+   }
   ]
  }
 }
