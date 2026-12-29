@@ -1223,6 +1223,53 @@
     "category": "it",
     "categoryName": "IT"
    }
+  ],
+  "2026-12-30": [
+   {
+    "term": "과세표준",
+    "reading": "",
+    "summary": "세금을 부과하기 위해 정한 과세 대상의 금액이나 가액을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/과세_표준",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "청문회",
+    "reading": "",
+    "summary": "공직 후보자나 공공 사안에 대해 국회나 기관이 자격과 적합성을 심사하는 절차를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/청문",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "신식민주의",
+    "reading": "",
+    "summary": "강대국이 경제적·정치적 수단으로 약소국을 간접적으로 지배하는 현상을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/신식민주의",
+    "category": "world",
+    "categoryName": "국제"
+   },
+   {
+    "term": "GRDP",
+    "reading": "지역내총생산",
+    "summary": "일정 기간 한 지역에서 생산된 최종 재화와 서비스의 부가가치 합계를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/지역내총생산",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "세계유산위원회",
+    "reading": "",
+    "summary": "유네스코 세계유산 목록 등재와 보존을 심의·결정하는 국제 기구를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/세계유산_위원회",
+    "category": "culture",
+    "categoryName": "문화"
+   }
   ]
  }
 }
