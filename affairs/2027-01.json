@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "month": "2027-01",
+ "days": {
+  "2027-01-01": [
+   {
+    "term": "달러인덱스",
+    "reading": "",
+    "summary": "주요 6개국 통화 대비 미국 달러의 가치를 지수화한 것을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/미국_달러_인덱스",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "비상계엄",
+    "reading": "",
+    "summary": "전시·사변 또는 이에 준하는 국가비상사태에 대처하기 위해 대통령이 선포하는 계엄을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/비상계엄",
+    "category": "society",
+    "categoryName": "사회"
+   },
+   {
+    "term": "SSBN",
+    "reading": "전략핵잠수함",
+    "summary": "잠수함발사탄도미사일(SLBM)을 탑재하고 핵 억제 임무를 수행하는 전략 핵잠수함을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/탄도미사일_잠수함",
+    "category": "world",
+    "categoryName": "국제"
+   },
+   {
+    "term": "Tokamak",
+    "reading": "토카막",
+    "summary": "강한 자기장으로 고온 플라즈마를 가두어 핵융합 반응을 일으키는 장치를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/토카막",
+    "category": "science",
+    "categoryName": "과학"
+   },
+   {
+    "term": "Threshold",
+    "reading": "임계치",
+    "summary": "어떤 현상이 일어나거나 성질이 바뀌는 경계가 되는 수치나 기준을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/통계학",
+    "category": "science",
+    "categoryName": "과학"
+   }
+  ]
+ }
+}
