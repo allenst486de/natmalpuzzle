@@ -48,6 +48,53 @@
     "category": "science",
     "categoryName": "과학"
    }
+  ],
+  "2027-01-02": [
+   {
+    "term": "CBAM",
+    "reading": "탄소국경조정제도",
+    "summary": "탄소 배출이 많은 제품의 수입 시 탄소 비용을 부과해 자국 산업과 외국 산업 간 경쟁 조건을 맞추는 제도를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/탄소국경조정제도",
+    "category": "politics",
+    "categoryName": "정치"
+   },
+   {
+    "term": "Tertiary Hospital",
+    "reading": "상급종합병원",
+    "summary": "고난도 중증 질환 치료와 전문 진료, 교육·연구 기능을 수행하도록 지정된 최상위 단계 종합병원을 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/상급종합병원",
+    "category": "life",
+    "categoryName": "생활"
+   },
+   {
+    "term": "Orbital Data Center",
+    "reading": "우주 데이터센터",
+    "summary": "우주 공간에 설치해 냉각 효율과 에너지 효율을 높이고 지상 인프라 부담을 줄이는 데이터센터를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/우주_기반_데이터_센터",
+    "category": "it",
+    "categoryName": "IT"
+   },
+   {
+    "term": "SPAC",
+    "reading": "스팩",
+    "summary": "비상장 기업을 인수·합병해 우회 상장시키는 것을 목적으로 설립된 명목 회사를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/스펙",
+    "category": "economy",
+    "categoryName": "경제"
+   },
+   {
+    "term": "무역흑자",
+    "reading": "",
+    "summary": "일정 기간 동안 수출액이 수입액을 초과하여 무역수지가 플러스를 기록하는 상태를 말한다.",
+    "source": "위키백과",
+    "url": "https://ko.wikipedia.org/wiki/무역수지",
+    "category": "economy",
+    "categoryName": "경제"
+   }
   ]
  }
 }
